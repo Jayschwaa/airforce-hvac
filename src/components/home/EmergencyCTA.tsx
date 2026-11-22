@@ -26,7 +26,7 @@ export function EmergencyCTA() {
               href="tel:+17542259220"
               className="font-rubik text-3xl font-bold text-white hover:text-white/80 transition-colors md:text-4xl"
             >
-              1-754-225-9220
+              754-225-9220
             </a>
           </div>
 

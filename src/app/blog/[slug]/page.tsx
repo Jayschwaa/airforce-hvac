@@ -209,7 +209,7 @@ export default async function BlogPostPage({
                 </Button>
                 <Button href="tel:+17542259220" variant="outline" size="md">
                   <Phone className="h-4 w-4 mr-1" />
-                  1-754-225-9220
+                  754-225-9220
                 </Button>
               </div>
             </div>

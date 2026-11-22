@@ -1,7 +1,7 @@
 // ── Company Info ──────────────────────────────────────────────
 
 export const COMPANY_NAME = "Air Force HVAC" as const;
-export const PHONE = "1-754-225-9220" as const;
+export const PHONE = "754-225-9220" as const;
 export const PHONE_HREF = "tel:+17542259220" as const;
 export const TEXT_PHONE = "754-225-9220" as const;
 export const TEXT_PHONE_HREF = "sms:+17542259220" as const;

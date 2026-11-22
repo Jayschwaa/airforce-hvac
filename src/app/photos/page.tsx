@@ -53,7 +53,7 @@ export default function PhotosPage() {
               className="mt-6 inline-flex items-center gap-2 rounded-lg bg-cyan-500 px-8 py-4 font-rubik font-semibold text-white transition-all hover:bg-cyan-600"
             >
               <Phone className="h-5 w-5" />
-              Call 1-754-225-9220
+              Call 754-225-9220
             </a>
           </div>
         </Container>

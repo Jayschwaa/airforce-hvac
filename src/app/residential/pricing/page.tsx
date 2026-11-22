@@ -346,7 +346,7 @@ export default function PricingPage() {
                   className="inline-flex items-center gap-2 rounded-lg bg-cyan-500 px-8 py-4 font-rubik font-semibold text-white transition-all hover:bg-cyan-600"
                 >
                   <Phone className="h-5 w-5" />
-                  Call to Book — 1-754-225-9220
+                  Call to Book — 754-225-9220
                 </a>
                 <a
                   href="sms:+17542259220"
@@ -430,7 +430,7 @@ export default function PricingPage() {
                 className="inline-flex items-center gap-2 rounded-lg bg-white px-8 py-4 font-rubik font-bold text-cyan-600 transition-all hover:bg-white/90"
               >
                 <Phone className="h-5 w-5" />
-                1-754-225-9220
+                754-225-9220
               </a>
               <a
                 href="sms:+17542259220"

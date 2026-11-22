@@ -173,7 +173,7 @@ export function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
                 className="w-full mt-4"
                 onClick={onClose}
               >
-                Call 1-754-225-9220
+                Call 754-225-9220
               </Button>
             </div>
           </motion.div>

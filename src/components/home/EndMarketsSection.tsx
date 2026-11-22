@@ -113,7 +113,7 @@ export function EndMarketsSection() {
             href="/contact"
             className="inline-flex items-center gap-2 rounded-lg bg-cyan-500 px-8 py-4 font-rubik font-semibold text-white transition-all hover:bg-cyan-600"
           >
-            Request a Commercial Bid — 1-754-225-9220
+            Request a Commercial Bid — 754-225-9220
           </a>
         </div>
       </Container>
