@@ -80,6 +80,10 @@ export function ContactForm({ className }: ContactFormProps) {
         service_type: data.serviceType,
         service_category: data.serviceCategory,
       });
+      // GTM custom-event trigger for form conversions.
+      const w = window as unknown as { dataLayer?: Record<string, unknown>[] };
+      w.dataLayer = w.dataLayer || [];
+      w.dataLayer.push({ event: "contact_form_success" });
       setSubmitted(true);
     } catch {
       setSendError(true);
