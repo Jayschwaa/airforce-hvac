@@ -38,6 +38,12 @@ interface ServicePrice {
 }
 
 const maintenanceServices: ServicePrice[] = [
+  {
+    service: "29-Point Maintenance Tune-Up",
+    regular: "$120",
+    member: "Included",
+    note: "Two per year included with Flight Club",
+  },
   { service: "Diagnostic Visit", regular: "$150", member: "$0" },
   { service: "After Hours Service Call", regular: "$300", member: "$150" },
   { service: "Air Handler Coil Cleaning", regular: "$500", member: "$450" },
