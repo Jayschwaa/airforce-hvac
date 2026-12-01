@@ -4,7 +4,7 @@ import {
   Home,
   Building2,
   Thermometer,
-  Droplets,
+  Fan,
   Zap,
   Wind,
   ShieldCheck,
@@ -15,9 +15,9 @@ import {
 
 const residentialServices = [
   { icon: Thermometer, label: "AC Repair & Installation" },
-  { icon: Droplets, label: "Plumbing" },
+  { icon: Wind, label: "Duct Cleaning" },
   { icon: Zap, label: "Electrical" },
-  { icon: Home, label: "Roofing" },
+  { icon: Fan, label: "Dryer Vent Cleaning" },
 ];
 
 const commercialServices = [
